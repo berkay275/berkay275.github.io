@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.berkay275.twa",
-        "sha256_cert_fingerprints": ["B8:E0:3C:9D:40:55:4B:23:CA:54:13:E5:7E:37:AB:22:37:E5:D8:C3:9A:78:E9:F0:41:A7:C5:41:77:AC:10:BA"]
-      }
-    }]
